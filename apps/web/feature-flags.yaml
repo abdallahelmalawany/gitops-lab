@@ -1,0 +1,7 @@
+# Used in the prune step: delete this file from Git and Argo CD deletes the ConfigMap.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: feature-flags
+data:
+  NEW_CHECKOUT: "false"
