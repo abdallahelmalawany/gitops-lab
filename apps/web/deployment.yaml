@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: hashicorp/http-echo:2.0
+          image: hashicorp/http-echo:1.0
           args: ["-text=hello from Git", "-listen=:5678"]
           readinessProbe:
             httpGet: { path: /, port: 5678 }
